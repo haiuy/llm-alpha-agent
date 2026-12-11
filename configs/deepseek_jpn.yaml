@@ -1,0 +1,39 @@
+# Same setup as the last run of ai_alpha_comp_deepseek.ipynb (JPN / TOP1600 / fundamental30).
+hypothesis: ""   # pass with --hypothesis or --hypothesis-file
+
+llm:
+  provider: deepseek
+  model: deepseek-v4-flash
+  base_url: https://api.deepseek.com
+  api_key_env: DEEPSEEK_API_KEY
+  thinking: true
+  reasoning_effort: high
+  # fill in from DeepSeek's pricing page to get cost per run in summary.json
+  price_input_per_m: 0.0
+  price_output_per_m: 0.0
+
+brain:
+  backend: ace
+  ace_lib_dir: ../alpha_creation_engine-main   # folder that contains ace_lib.py
+  dataset_ids: [fundamental17, fundamental23]
+  data_type: ALL
+  min_coverage: 0.6
+  concurrent_simulations: 3
+  settings:
+    region: USA
+    universe: TOP3000
+    delay: 1
+    decay: 4
+    neutralization: MARKET
+    truncation: 0.08
+    test_period: P2Y0M
+
+agent:
+  max_steps: 40
+  simulation_budget: 40
+  max_batch: 10
+  max_fields_per_alpha: 4
+  max_operators_per_alpha: 8
+  keep_last_turns: 12
+  target_sharpe: 1.58
+  target_fitness: 1.0

@@ -1,0 +1,18 @@
+# Runs without BRAIN credentials: a deterministic fake simulator (results are NOT real).
+hypothesis: >
+  Firms whose operating cash flow is improving relative to reported earnings have higher-quality
+  earnings and tend to outperform peers in the same industry.
+
+llm:
+  provider: deepseek
+  model: deepseek-v4-flash
+  thinking: true
+  reasoning_effort: high
+
+brain:
+  backend: mock
+  min_coverage: 0.6
+
+agent:
+  max_steps: 20
+  simulation_budget: 20

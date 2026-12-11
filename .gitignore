@@ -1,0 +1,20 @@
+# secrets
+.env
+*.env
+
+# WorldQuant-owned code and private research outputs: never commit
+ace_lib*.py
+helpful_functions.py
+runs/
+cache/
+*_code.csv
+Submitted_alphas.csv
+
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# logs (ace_lib writes BRAIN responses here)
+*.log

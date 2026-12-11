@@ -1,0 +1,11 @@
+langgraph>=1.0
+openai>=1.100
+pydantic>=2.7
+pandas>=2.2
+pyyaml>=6.0
+python-dotenv>=1.0
+tabulate>=0.9
+requests>=2.31
+tqdm>=4.66        # needed by WorldQuant's ace_lib.py
+# dev
+pytest>=8
